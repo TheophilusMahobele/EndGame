@@ -1,0 +1,40 @@
+# Directories that Ren'Py changes files in.
+/game/saves/
+/game/cache/
+/renpy/common/saves/
+
+# Files Ren'Py can generate.
+*.pyc
+*.rpyc
+**~
+*.bak
+
+# Error, log, and output files.
+output.txt
+errors.txt
+log.txt
+traceback.txt
+
+# Launcher-generated files.
+dlc.txt
+# Preserves the Android and iOS build files:
+# android.txt
+# ios.txt
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Linux
+# .directory
+
+# Other directories and files to ignore that are not Ren'Py specific
+/.vscode/
+.idea/
+/build/
+/dist/
+/docs/build/
+# The following lines were taken from the official Ren'Py repository.
+# Source: https://github.com/renpy/renpy/blob/master/.gitignore
